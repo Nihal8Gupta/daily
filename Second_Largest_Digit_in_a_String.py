@@ -1,4 +1,4 @@
-def secondHighest(self, s: str) -> int:
+def secondHighest(s: str) -> int:
     f_max = -1
     sec_max = -1
     for i in s:
