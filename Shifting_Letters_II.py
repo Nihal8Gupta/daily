@@ -16,12 +16,9 @@ def shiftingLetters(s: str, shifts: list[list[int]]) -> str:
     print(diff_arr)
     result = ''
     for i in range(length):
-        if diff_arr[i] < 0:
-            result += chr((ord(s[i]) - ord('a') + diff_arr[i]) % 26 + ord('a'))
-        elif diff_arr[i] > 0:
-            result += chr((ord(s[i]) - ord('a') + diff_arr[i]) % 26 + ord('a'))
-        else:
-            result += s[i]
+        result += chr(
+        (ord(s[i]) - ord('a') + diff_arr[i]) % 26 + ord('a')
+        )
     return result
 
 s = "dztz" 
